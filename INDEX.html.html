@@ -1,0 +1,1186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>3-Chloromethylstyrene (m-CMS) — Market Intelligence Report</title>
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:'Segoe UI',Arial,sans-serif;background:#f0f2f5;color:#222;display:flex;min-height:100vh}
+  /* SIDEBAR */
+  #sidebar{width:260px;min-width:260px;background:#0d1b2a;color:#cdd9e5;position:fixed;top:0;left:0;height:100vh;overflow-y:auto;display:flex;flex-direction:column;z-index:100}
+  #sidebar .brand{padding:22px 18px 12px;border-bottom:1px solid #1e3a55}
+  #sidebar .brand .tag{font-size:9px;letter-spacing:2px;color:#4fc3f7;text-transform:uppercase;font-weight:700}
+  #sidebar .brand h2{font-size:13px;color:#fff;margin-top:5px;line-height:1.4}
+  #sidebar .meta{padding:12px 18px;font-size:11px;color:#7a96b0;border-bottom:1px solid #1e3a55}
+  #sidebar .meta span{display:block;margin-bottom:3px}
+  #sidebar nav{flex:1;padding:12px 0}
+  #sidebar nav a{display:flex;align-items:center;gap:10px;padding:9px 18px;font-size:12px;color:#cdd9e5;text-decoration:none;transition:background .2s,color .2s}
+  #sidebar nav a:hover,#sidebar nav a.active{background:#1e3a55;color:#4fc3f7}
+  #sidebar nav a .badge{background:#1565c0;color:#fff;font-size:10px;font-weight:700;border-radius:4px;padding:1px 6px;min-width:22px;text-align:center}
+  #sidebar nav a.active .badge{background:#4fc3f7;color:#0d1b2a}
+  #sidebar .pdf-btn{padding:16px 18px;border-top:1px solid #1e3a55}
+  #sidebar .pdf-btn button{width:100%;background:#4fc3f7;color:#0d1b2a;border:none;border-radius:7px;padding:10px;font-size:13px;font-weight:700;cursor:pointer;letter-spacing:.5px}
+  #sidebar .pdf-btn button:hover{background:#29b6f6}
+  /* MAIN */
+  #main{margin-left:260px;flex:1;min-width:0}
+  /* HERO */
+  .hero{background:linear-gradient(135deg,#0d2240 0%,#0a3060 50%,#0d1b2a 100%);color:#fff;padding:44px 44px 36px}
+  .hero .report-tag{font-size:10px;letter-spacing:3px;color:#4fc3f7;text-transform:uppercase;font-weight:700;margin-bottom:14px}
+  .hero h1{font-size:46px;font-weight:900;line-height:1.05;margin-bottom:10px}
+  .hero h1 span{color:#4fc3f7}
+  .hero .sub{font-size:14px;color:#90b8d8;max-width:720px;line-height:1.6;margin-bottom:20px}
+  .chips{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+  .chip{background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.18);color:#cde;font-size:11px;padding:4px 12px;border-radius:20px}
+  .chip.blue{background:rgba(79,195,247,.15);border-color:rgba(79,195,247,.4);color:#4fc3f7}
+  .kpi-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .kpi{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:10px;padding:18px;min-height:90px}
+  .kpi .val{font-size:22px;font-weight:900;line-height:1.1;margin-bottom:4px}
+  .kpi .val.green{color:#69f0ae}
+  .kpi .val.amber{color:#ffd740}
+  .kpi .val.blue{color:#4fc3f7}
+  .kpi .val.red{color:#ff5252}
+  .kpi .lbl{font-size:11px;color:#90b8d8;line-height:1.4}
+  /* SECTIONS */
+  .sections{padding:32px 40px}
+  .section{margin-bottom:44px;scroll-margin-top:20px}
+  .sec-hdr{display:flex;align-items:center;gap:14px;margin-bottom:20px}
+  .sec-hdr .num{background:#1565c0;color:#fff;font-size:13px;font-weight:800;width:32px;height:32px;border-radius:6px;display:flex;align-items:center;justify-content:center;flex-shrink:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .sec-hdr h2{font-size:20px;font-weight:700;color:#1a2a3a}
+  .sec-hdr h2 span{color:#1565c0}
+  .card{background:#fff;border-radius:10px;box-shadow:0 1px 4px rgba(0,0,0,.07);margin-bottom:18px;overflow:hidden}
+  .card-hdr{background:#f7f9fc;border-left:4px solid #1565c0;padding:12px 18px;font-size:13px;font-weight:700;color:#1565c0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .card-body{padding:18px}
+  /* TABLES */
+  table{width:100%;border-collapse:collapse;font-size:12.5px}
+  th{background:#1565c0;color:#fff;padding:10px 12px;text-align:left;font-weight:700;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  td{padding:9px 12px;border-bottom:1px solid #eef2f7;vertical-align:top}
+  tr:nth-child(even) td{background:#f7fafd}
+  tr:hover td{background:#eef5ff}
+  .india-row td{background:#fff8e1!important;border-left:3px solid #f9a825;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .india-row:hover td{background:#fff0b3!important}
+  td a{color:#1565c0;font-size:11px;word-break:break-all}
+  /* PROPS GRID */
+  .prop-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:12px}
+  .prop{background:#f7f9fc;border-radius:8px;padding:12px 14px}
+  .prop .lbl{font-size:10px;color:#6a8099;text-transform:uppercase;letter-spacing:.8px;margin-bottom:4px}
+  .prop .val{font-size:14px;font-weight:700;color:#1a2a3a}
+  /* ALERTS */
+  .alert{border-radius:8px;padding:12px 16px;font-size:13px;margin-bottom:16px;border-left:4px solid}
+  .alert.info{background:#e3f2fd;border-color:#1565c0;color:#0d47a1}
+  .alert.warning{background:#fff8e1;border-color:#f9a825;color:#7a5c00}
+  .alert.success{background:#e8f5e9;border-color:#43a047;color:#1b5e20}
+  .alert.danger{background:#fce4ec;border-color:#e53935;color:#7f0000}
+  /* SWOT */
+  .swot{display:grid;grid-template-columns:1fr 1fr;gap:2px;border-radius:10px;overflow:hidden}
+  .swot-cell{padding:18px;min-height:160px}
+  .swot-cell h3{font-size:13px;font-weight:800;margin-bottom:10px}
+  .swot-cell ul{font-size:12px;line-height:1.7;padding-left:16px}
+  .sw{background:#e8f5e9;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .sw h3{color:#2e7d32}
+  .wk{background:#fce4ec;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .wk h3{color:#c62828}
+  .op{background:#e3f2fd;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .op h3{color:#1565c0}
+  .th{background:#fff8e1;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .th h3{color:#e65100}
+  /* PORTER */
+  .porter-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+  .force{background:#fff;border-radius:9px;border-top:4px solid #ccc;padding:14px;box-shadow:0 1px 4px rgba(0,0,0,.07);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .force.red{border-top-color:#e53935}
+  .force.orange{border-top-color:#fb8c00}
+  .force.green{border-top-color:#43a047}
+  .force h4{font-size:12px;font-weight:800;color:#1a2a3a;margin-bottom:6px}
+  .force .lvl{font-size:11px;font-weight:700;margin-bottom:8px}
+  .force .lvl.high{color:#e53935}
+  .force .lvl.med{color:#fb8c00}
+  .force .lvl.low{color:#43a047}
+  .force p{font-size:11.5px;color:#4a5a6a;line-height:1.5}
+  /* PESTLE */
+  .pestle-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .pestle-cell{background:#fff;border-radius:9px;border-left:4px solid #1565c0;padding:14px;box-shadow:0 1px 4px rgba(0,0,0,.07);print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .pestle-cell h4{font-size:12px;font-weight:800;color:#1565c0;margin-bottom:8px}
+  .pestle-cell ul{font-size:12px;color:#4a5a6a;line-height:1.6;padding-left:16px}
+  /* BCG */
+  .bcg{display:grid;grid-template-columns:1fr 1fr;gap:2px;border-radius:10px;overflow:hidden;margin-bottom:12px}
+  .bcg-cell{padding:16px;min-height:110px}
+  .bcg-cell h4{font-size:12px;font-weight:800;margin-bottom:6px}
+  .bcg-cell p{font-size:11.5px;line-height:1.5}
+  .star-cell{background:#fff3e0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .star-cell h4{color:#e65100}
+  .qm-cell{background:#e3f2fd;border:2px solid #1565c0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .qm-cell h4{color:#1565c0}
+  .cow-cell{background:#e8f5e9;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .cow-cell h4{color:#2e7d32}
+  .dog-cell{background:#fafafa}
+  .dog-cell h4{color:#777}
+  /* ANSOFF */
+  .ansoff{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+  .ansoff-cell{background:#fff;border-radius:9px;padding:16px;box-shadow:0 1px 4px rgba(0,0,0,.07)}
+  .ansoff-cell h4{font-size:12px;font-weight:800;color:#1a2a3a;margin-bottom:6px}
+  .ansoff-cell p{font-size:12px;color:#4a5a6a;line-height:1.5}
+  .tag{display:inline-block;font-size:10px;font-weight:700;padding:2px 8px;border-radius:20px;margin-bottom:8px}
+  .tag.recommended{background:#e8f5e9;color:#2e7d32}
+  .tag.medterm{background:#e3f2fd;color:#1565c0}
+  .tag.na{background:#f5f5f5;color:#777}
+  .tag.cautious{background:#fff8e1;color:#e65100}
+  .tag.start{background:#e8f5e9;color:#2e7d32}
+  .tag.longterm{background:#fce4ec;color:#c62828}
+  .tag.opportunistic{background:#e3f2fd;color:#1565c0}
+  /* VALUE CHAIN */
+  .vc-flow{display:flex;align-items:center;gap:0;margin-bottom:18px;flex-wrap:wrap}
+  .vc-step{background:#e8edf3;border-radius:6px;padding:8px 12px;font-size:11px;font-weight:700;color:#6a8099;text-align:center;margin:4px 2px}
+  .vc-step.active{background:#1565c0;color:#fff;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .vc-arrow{color:#bbb;font-size:16px;margin:0 2px}
+  /* NEXT STEPS */
+  .steps{display:flex;flex-direction:column;gap:12px}
+  .step{display:flex;align-items:flex-start;gap:14px}
+  .step .num{background:#1565c0;color:#fff;border-radius:50%;width:32px;height:32px;display:flex;align-items:center;justify-content:center;font-size:13px;font-weight:800;flex-shrink:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .step .content strong{display:block;font-size:13px;color:#1a2a3a;margin-bottom:2px}
+  .step .content span{font-size:12px;color:#6a8099}
+  /* REFS */
+  .refs{counter-reset:ref;list-style:none}
+  .refs li{counter-increment:ref;padding:8px 0;border-bottom:1px solid #eef2f7;font-size:12px;line-height:1.5;display:flex;gap:10px}
+  .refs li::before{content:counter(ref);background:#1565c0;color:#fff;font-size:10px;font-weight:700;padding:2px 6px;border-radius:4px;flex-shrink:0;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .refs li a{color:#1565c0}
+  /* VERDICT */
+  .verdict{background:linear-gradient(135deg,#e8f5e9,#f0fff4);border:2px solid #43a047;border-radius:12px;padding:22px;margin-bottom:20px;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .verdict h3{color:#2e7d32;font-size:16px;margin-bottom:10px}
+  .verdict p{font-size:13px;color:#2d4a30;line-height:1.7}
+  /* RISK TAGS */
+  .risk-high{background:#fce4ec;color:#c62828;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .risk-med{background:#fff8e1;color:#e65100;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .risk-low{background:#e8f5e9;color:#2e7d32;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  /* COUNTRY SHARE TAGS */
+  .share-dom{background:#e3f2fd;color:#1565c0;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .share-min{background:#f3e5f5;color:#6a1b9a;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  .share-zero{background:#e8f5e9;color:#2e7d32;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700;print-color-adjust:exact;-webkit-print-color-adjust:exact}
+  /* FOOTER */
+  footer{background:#0d1b2a;color:#7a96b0;text-align:center;padding:18px;font-size:12px;margin-top:20px}
+  footer span{color:#4fc3f7}
+  /* PRINT */
+  @media print{
+    #sidebar{display:none!important}
+    #main{margin-left:0!important}
+    body{background:#fff}
+    .card{box-shadow:none;break-inside:avoid}
+    .section{break-inside:avoid}
+    *{print-color-adjust:exact!important;-webkit-print-color-adjust:exact!important}
+    .hero{background:linear-gradient(135deg,#0d2240,#0a3060,#0d1b2a)!important}
+  }
+</style>
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<div id="sidebar">
+  <div class="brand">
+    <div class="tag">Market Intelligence Report · June 2026</div>
+    <h2>3-Chloromethylstyrene<br><span style="color:#4fc3f7">(m-CMS)</span> Analysis</h2>
+  </div>
+  <div class="meta">
+    <span>📅 Prepared: June 2026</span>
+    <span>🏭 CAS: 30030-25-2</span>
+    <span>🔬 Formula: C₉H₉Cl</span>
+    <span>🌐 Scope: Global + India</span>
+  </div>
+  <nav id="sidenav">
+    <a href="#s01"><span class="badge">01</span> Product Overview</a>
+    <a href="#s02"><span class="badge">02</span> Synthesis & Manufacturing</a>
+    <a href="#s03"><span class="badge">03</span> Applications & Markets</a>
+    <a href="#s04"><span class="badge">04</span> Market Analysis</a>
+    <a href="#s05"><span class="badge">05</span> Pricing Intelligence</a>
+    <a href="#s06"><span class="badge">06</span> Regulatory & Compliance</a>
+    <a href="#s07"><span class="badge">07</span> Target Customers</a>
+    <a href="#s08"><span class="badge">08</span> Strategic Frameworks</a>
+    <a href="#s09"><span class="badge">09</span> Feasibility & Recommendation</a>
+    <a href="#s10"><span class="badge">10</span> Sources & References</a>
+  </nav>
+  <div class="pdf-btn">
+    <button onclick="window.print()">⬇ Download PDF</button>
+  </div>
+</div>
+
+<!-- MAIN CONTENT -->
+<div id="main">
+
+<!-- HERO -->
+<div class="hero">
+  <div class="report-tag">Market Intelligence Report · June 2026 · Specialty Chemicals Division</div>
+  <h1>3-CHLOROMETHYL<span>STYRENE</span> <span style="font-size:32px">(m-CMS)</span></h1>
+  <p class="sub">A comprehensive strategic intelligence report covering product properties, synthesis routes, global &amp; India market analysis, pricing, regulatory compliance, and business feasibility — prepared for senior management decision-making.</p>
+  <div class="chips">
+    <span class="chip blue">CAS 30030-25-2</span>
+    <span class="chip">C₉H₉Cl · MW 152.62 g/mol</span>
+    <span class="chip">Vinylbenzyl Chloride · m-CMS</span>
+    <span class="chip blue">Ion Exchange Membrane Monomer</span>
+    <span class="chip blue">Specialty Polymer Intermediate</span>
+    <span class="chip blue">Merrifield Resin Precursor</span>
+    <span class="chip blue">Pharma / Biopharma Intermediate</span>
+  </div>
+  <div class="kpi-grid">
+    <div class="kpi">
+      <div class="val amber">USD ~90–210M</div>
+      <div class="lbl">Global CMS Market Est. 2024<br>(broader m+p isomers class)</div>
+    </div>
+    <div class="kpi">
+      <div class="val blue">CAGR 3.7–5.6%</div>
+      <div class="lbl">CMS Market Growth to 2030<br>(ion exchange + specialty polymer pull)</div>
+    </div>
+    <div class="kpi">
+      <div class="val green">USD 1B→1.4B</div>
+      <div class="lbl">Ion Exchange Membrane Market<br>2024→2033 (primary end-market)</div>
+    </div>
+    <div class="kpi">
+      <div class="val amber">~77% AGC Share</div>
+      <div class="lbl">AGC (Japan) dominates global CMS<br>production — supply concentration risk</div>
+    </div>
+    <div class="kpi">
+      <div class="val red">~0%</div>
+      <div class="lbl">India Domestic CMS Production<br>First-mover opportunity</div>
+    </div>
+    <div class="kpi">
+      <div class="val blue">GROWING</div>
+      <div class="lbl">Green Hydrogen / AEM Electrolyzer<br>Demand — emerging high-growth driver</div>
+    </div>
+  </div>
+</div>
+
+<div class="sections">
+
+<!-- SECTION 01 -->
+<div class="section" id="s01">
+  <div class="sec-hdr">
+    <div class="num">01</div>
+    <h2>Product Overview &amp; <span>Identity</span></h2>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Chemical Identity</div>
+    <div class="card-body">
+      <div class="prop-grid">
+        <div class="prop"><div class="lbl">IUPAC Name</div><div class="val">1-Chloromethyl-3-ethenylbenzene</div></div>
+        <div class="prop"><div class="lbl">CAS Number</div><div class="val">30030-25-2</div></div>
+        <div class="prop"><div class="lbl">Molecular Formula</div><div class="val">C₉H₉Cl</div></div>
+        <div class="prop"><div class="lbl">Molecular Weight</div><div class="val">152.62 g/mol</div></div>
+        <div class="prop"><div class="lbl">PubChem CID</div><div class="val">148861 (ChemSpider)</div></div>
+        <div class="prop"><div class="lbl">InChI Key</div><div class="val">HMDQPBSDHHTRNI-UHFFFAOYSA-N</div></div>
+        <div class="prop"><div class="lbl">SMILES</div><div class="val">ClCc1cccc(C=C)c1</div></div>
+        <div class="prop"><div class="lbl">EC Number</div><div class="val">Not separately listed (included under halogenated derivatives of hydrocarbons)</div></div>
+      </div>
+      <p style="margin-top:14px;font-size:12.5px;color:#4a5a6a;line-height:1.7">
+        <strong>Synonyms:</strong> 3-Chloromethylstyrene · m-Chloromethylstyrene · Vinylbenzyl Chloride (VBC, m-isomer) · (Chloromethyl)ethenylbenzene · m-CMS · 3-(Chloromethyl)styrene
+        <br><br>
+        3-Chloromethylstyrene is an aromatic halogenated monomer featuring two distinct reactive groups: a <strong>vinyl group (CH=CH₂)</strong> enabling free-radical polymerization, and a <strong>benzylic chloromethyl group (–CH₂Cl)</strong> capable of nucleophilic substitution. This bifunctionality makes it a uniquely versatile building block. The meta-isomer (CAS 30030-25-2) co-exists in commerce with the para-isomer (4-CMS, CAS 1592-20-7); most industrial grades are sold as CMS-P (m/p mixture, approximately 72:28 ratio) or CMS-14 (predominantly p-isomer). The pure m-isomer is a research/specialty grade product. Commercially, 3-CMS serves as a precursor for anion exchange membranes, Merrifield solid-phase synthesis resins, specialty polymer modifications, photographic materials, and pharmaceutical intermediates.
+        <br><br>
+        Source: <a href="https://www.chemspider.com/Chemical-Structure.148861.html">ChemSpider</a> | <a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc (Aug 2025)</a> | <a href="https://www.seimichemical.co.jp/eng/product/function/">AGC Seimi Chemical</a>
+      </p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Physical &amp; Chemical Properties</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Property</th><th>Value</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Appearance</td><td>Light yellow to colorless liquid</td><td><a href="https://haihangchem.com/products/vinylbenzyl-chloride-cas-30030-25-2/">Haihang Chem</a></td></tr>
+          <tr><td>Physical State at RT</td><td>Liquid (mp –30°C)</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>Melting Point</td><td>–30°C</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>Boiling Point</td><td>226.4 ± 9.0°C at 760 mmHg</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>Density</td><td>1.1 ± 0.1 g/cm³</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>Flash Point</td><td>88.8 ± 11.4°C</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>Refractive Index</td><td>1.570</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>Vapour Pressure</td><td>0.1 ± 0.4 mmHg at 25°C</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>Vapour Density</td><td>5.3 (vs air)</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>LogP</td><td>2.97</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>Stability / Storage</td><td>Prone to polymerization; store with inhibitor (typically 4-tert-butylcatechol or equivalent); –20°C recommended; away from heat, light, and oxidants</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>Solubility</td><td>Soluble in organic solvents (THF, toluene, DMF, DCM); limited aqueous solubility</td><td>Chemical class behavior</td></tr>
+          <tr><td>GHS Hazard Class</td><td>Corrosive (GHS05), Acute Toxicity (GHS06), Environmental Hazard (GHS09); Signal Word: DANGER</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc MSDS</a></td></tr>
+          <tr><td>Hazard Statements</td><td>H302 (Harmful if swallowed) · H311 (Toxic in contact with skin) · H314 (Causes burns) · H317 (Skin sensitizer) · H400 (Aquatic toxicity)</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+          <tr><td>UN Transport</td><td>UN 3265, Class 8 (Corrosive), PG III</td><td><a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">Chemsrc</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Product Grades &amp; Isomer Forms</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Grade / Product Type</th><th>Composition</th><th>Primary Use</th><th>Stabilizer</th></tr></thead>
+        <tbody>
+          <tr><td><strong>CMS-P</strong> (mixture)</td><td>~72% meta + ~28% para isomer (actual; often cited as 60:40)</td><td>General ion exchange resin, specialty polymer applications; broad industrial use</td><td>Polymerization inhibitor (TBC or equivalent)</td></tr>
+          <tr><td><strong>CMS-14</strong> (para-rich)</td><td>Predominantly para-isomer (≥90%); AGC Seimi proprietary grade</td><td>Photographic materials, higher-purity polymer applications</td><td>Polymerization inhibitor</td></tr>
+          <tr><td><strong>3-CMS Pure</strong> (m-isomer)</td><td>≥97% meta-isomer (CAS 30030-25-2); research/specialty</td><td>Targeted research, specific copolymer properties, pharma intermediate R&amp;D</td><td>Polymerization inhibitor</td></tr>
+          <tr><td><strong>4-CMS Pure</strong> (p-isomer)</td><td>≥97% para-isomer (CAS 1592-20-7)</td><td>Merrifield resin backbone, photoresist copolymers, anion exchange membranes</td><td>Polymerization inhibitor</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:10px;font-size:12px;color:#6a8099">Source: <a href="https://www.seimichemical.co.jp/eng/product/function/">AGC Seimi Chemical</a> | <a href="https://pubmed.ncbi.nlm.nih.gov/11543602/">NMR isomer characterization — PubMed</a></p>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">HS Codes</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Region</th><th>HS Code</th><th>Description</th></tr></thead>
+        <tbody>
+          <tr class="india-row"><td>🇮🇳 India (ITC-HS)</td><td><strong>2903 99 90</strong></td><td>Halogenated derivatives of hydrocarbons — other (halogenated aromatic not elsewhere classified)</td></tr>
+          <tr><td>International (WCO)</td><td><strong>2903.99</strong></td><td>Other halogenated derivatives of hydrocarbons</td></tr>
+        </tbody>
+      </table>
+      <div class="alert warning" style="margin-top:14px">⚠ HS code classification should be verified with a licensed customs agent. Chloromethylstyrene may also be classified under 2903.19 (halogenated aromatic hydrocarbons) depending on customs authority interpretation. Confirm with DGFT (India) before import/export.</div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 02 -->
+<div class="section" id="s02">
+  <div class="sec-hdr">
+    <div class="num">02</div>
+    <h2>Synthesis &amp; <span>Manufacturing</span></h2>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Key Synthesis Routes</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>#</th><th>Route Name</th><th>Starting Materials</th><th>Key Conditions / Steps</th><th>Yield</th><th>Reference</th></tr></thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><strong>Chlorination of Vinyltoluene (VT)</strong><br><span style="font-size:11px;background:#e3f2fd;color:#1565c0;padding:2px 6px;border-radius:4px">Industrial Route · Predominant</span></td>
+            <td>Vinyltoluene (VT, meta+para mixture); Cl₂ or SO₂Cl₂ (sulfuryl chloride)</td>
+            <td>Benzylic chlorination of VT under photochemical or radical conditions. Produces CMS-P (m/p mixture). Selectivity controlled by conditions — photo-initiated Cl₂ chlorination favors benzylic position.</td>
+            <td>75–90%</td>
+            <td><a href="https://www.seimichemical.co.jp/eng/product/function/">AGC Seimi Chemical</a> | US Patent 6015645</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><strong>Chloromethylation of Styrene</strong><br><span style="font-size:11px;background:#fff8e1;color:#e65100;padding:2px 6px;border-radius:4px">Hazardous · Carcinogen Risk</span></td>
+            <td>Styrene; Formaldehyde; HCl / chloromethyl methyl ether (CMME)</td>
+            <td>Friedel-Crafts type chloromethylation (Blanc reaction). CMME is a known carcinogen — routes via CMME are being phased out in regulated markets. Some Chinese producers still use this route.</td>
+            <td>60–80%</td>
+            <td>Organic Synthesis literature; Fuda Biopharm technical notes</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><strong>RAFT / Controlled Polymerization of Monomer</strong><br><span style="font-size:11px;background:#e8f5e9;color:#2e7d32;padding:2px 6px;border-radius:4px">Downstream Use Route</span></td>
+            <td>3-CMS (m-isomer) monomer + RAFT agent</td>
+            <td>Reversible addition-fragmentation chain transfer (RAFT) homopolymerization to produce poly(3-chloromethylstyrene) block copolymers. Not a synthesis route for monomer, but key downstream processing step.</td>
+            <td>N/A (conversion-based)</td>
+            <td><a href="https://haihangchem.com/products/vinylbenzyl-chloride-cas-30030-25-2/">Haihang Chem VBC technical notes</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Key Raw Materials</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Raw Material</th><th>Source / Origin</th><th>India Availability</th><th>Relevance</th></tr></thead>
+        <tbody>
+          <tr><td>Vinyltoluene (VT)</td><td>Petrochemical — ethylbenzene/styrene derivative; produced from toluene + ethylene or disproportionation</td><td><span style="background:#fff8e1;color:#e65100;padding:2px 6px;border-radius:4px;font-size:11px">Importable (USA, China)</span></td><td>Primary feedstock for Route 1 (industrial chlorination)</td></tr>
+          <tr><td>Chlorine (Cl₂) / Sulfuryl Chloride (SO₂Cl₂)</td><td>Chlor-alkali industry; widely available globally</td><td><span style="background:#e8f5e9;color:#2e7d32;padding:2px 6px;border-radius:4px;font-size:11px">Widely Available</span></td><td>Chlorinating agent for Route 1</td></tr>
+          <tr><td>Styrene</td><td>Petrochemical — ethylbenzene dehydrogenation</td><td><span style="background:#e8f5e9;color:#2e7d32;padding:2px 6px;border-radius:4px;font-size:11px">Widely Available</span></td><td>Feedstock for Route 2; also copolymerization partner</td></tr>
+          <tr><td>Polymerization Inhibitor (TBC / 4-tBu-catechol)</td><td>Specialty chemical</td><td><span style="background:#fff8e1;color:#e65100;padding:2px 6px;border-radius:4px;font-size:11px">Importable</span></td><td>Stability additive — critical for storage and transport</td></tr>
+          <tr><td>Divinylbenzene (DVB)</td><td>Petrochemical co-monomer</td><td><span style="background:#fff8e1;color:#e65100;padding:2px 6px;border-radius:4px;font-size:11px">Importable</span></td><td>Crosslinker in Merrifield resin and ion exchange resin copolymers</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Manufacturing Complexity Assessment</div>
+    <div class="card-body">
+      <div class="prop-grid">
+        <div class="prop"><div class="lbl">Complexity Rating</div><div class="val" style="color:#fb8c00">MEDIUM</div></div>
+        <div class="prop"><div class="lbl">Key Challenge</div><div class="val" style="font-size:12px">Polymerization tendency — inhibitor required throughout; handling of Cl₂/SO₂Cl₂</div></div>
+        <div class="prop"><div class="lbl">Hazard Level</div><div class="val" style="color:#e53935">HIGH — Corrosive, toxic, skin sensitizer, aquatic hazard; Route 2 uses carcinogenic CMME</div></div>
+        <div class="prop"><div class="lbl">Temperature Sensitivity</div><div class="val" style="font-size:12px">–20°C storage recommended; cold-chain logistics essential</div></div>
+        <div class="prop"><div class="lbl">Equipment Requirements</div><div class="val" style="font-size:12px">Corrosion-resistant reactors (Cl₂ service), inert atmosphere handling</div></div>
+        <div class="prop"><div class="lbl">Isomer Separation</div><div class="val" style="font-size:12px">Pure m-isomer requires fractional distillation or separation from p-isomer mixture</div></div>
+      </div>
+      <div class="alert info" style="margin-top:14px">
+        <strong>India Strategic Note:</strong> India has a well-established chlor-alkali and petrochemical base (Gujarat, Maharashtra). Vinyltoluene must be imported but styrene is locally available. The preferred industrial Route 1 (VT chlorination) is viable in India with appropriate Cl₂ handling infrastructure. Manufacturing is more accessible than many specialty chemicals — key barrier is market volume justification.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 03 -->
+<div class="section" id="s03">
+  <div class="sec-hdr">
+    <div class="num">03</div>
+    <h2>Industry Applications, End-Products &amp; <span>Application Market Sizes</span></h2>
+  </div>
+
+  <p style="font-size:13px;color:#4a5a6a;line-height:1.7;margin-bottom:20px">
+    3-Chloromethylstyrene's bifunctionality (vinyl + benzylic chloride) drives five major application clusters. The chloromethyl group undergoes nucleophilic substitution (amination, quaternization, esterification, thioetherification), while the vinyl group polymerizes via radical or RAFT pathways. This unique dual reactivity is exploited across ion exchange technologies, solid-phase chemistry, specialty polymers, energy materials, and pharma synthesis.
+  </p>
+
+  <!-- 3.1 Ion Exchange Membranes -->
+  <div class="card">
+    <div class="card-hdr">3.1 — Ion Exchange Membranes &amp; Resins (Largest Application)</div>
+    <div class="card-body">
+      <p style="font-size:13px;color:#4a5a6a;line-height:1.7;margin-bottom:16px">
+        CMS (particularly CMS-P mixture) is polymerized with styrene and crosslinked with divinylbenzene to produce chloromethylated polystyrene. The –CH₂Cl groups are then quaternized with trimethylamine or other tertiary amines to create <strong>anion exchange membranes (AEM)</strong> and <strong>anion exchange resins (AER)</strong>. These are used in water treatment (demineralization, deionization), food processing, pharmaceutical purification, and the rapidly growing green hydrogen (AEM electrolyzer) sector. The ion exchange membrane application holds ~37% of total CMS demand. Source: <a href="https://www.qyresearch.com/reports/3158332/chloromethyl-styrene">QYResearch</a>
+      </p>
+      <table>
+        <thead><tr><th>End-Product / Process</th><th>Details of Use</th><th>Key Companies</th></tr></thead>
+        <tbody>
+          <tr><td>Anion Exchange Membranes (AEM) for Water Electrolyzers</td><td>CMS copolymer quaternized → hydroxide-conducting AEM; used in AEM water electrolyzers for green hydrogen production</td><td>Enapter (Germany), Agastya (USA), Hygreen Energy (China), Ecolectro (USA)</td></tr>
+          <tr><td>Strong Base Anion Exchange Resins</td><td>Poly(CMS-co-DVB) aminated → strong base anion exchange resin for water demineralization, deionization</td><td>LANXESS (Lewatit, Germany), DuPont (AmberLite, USA), Purolite (UK), Thermax (India)</td></tr>
+          <tr><td>Fuel Cell AEM</td><td>Electrospun poly(styrene-co-VBC-co-acrylonitrile) nanofiber AEM for fuel cell applications</td><td>Academic/CRO (Gachon University, KNU); commercial development in progress</td></tr>
+          <tr><td>Wastewater Treatment Resins</td><td>Anion exchange resins for PFAS removal, heavy metal scavenging, nitrate removal from groundwater</td><td>Dow (USA), Mitsubishi Chemical (Japan), Ion Exchange India Ltd.</td></tr>
+        </tbody>
+      </table>
+      <table style="margin-top:14px">
+        <thead><tr><th>Market Segment</th><th>Global Size</th><th>CAGR</th><th>Major Manufacturers</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Ion Exchange Membrane Market</td><td>USD 1,011–1,148M (2024)</td><td>3.7–4.4%</td><td>3M, DuPont, Merck KGaA, LANXESS, Asahi Kasei, Dioxide Materials</td><td><a href="https://www.imarcgroup.com/ion-exchange-membrane-market">IMARC Group 2024</a></td></tr>
+          <tr><td>Ion Exchange Resins Market</td><td>USD 1.55–2.1B (2024)</td><td>4.7–5.7%</td><td>DuPont, LANXESS, Purolite, Mitsubishi Chemical, Thermax (India), ResinTech</td><td><a href="https://www.marketsandmarkets.com/Market-Reports/ion-exchange-resins-market-865.html">MarketsandMarkets 2024</a></td></tr>
+          <tr><td>AEM Electrolyzer Market (Green Hydrogen)</td><td>Nascent; commercial MW-scale deployments beginning 2024–2025</td><td>>30% (very high growth)</td><td>Enapter (Germany), Agastya (USA), Hygreen Energy (China)</td><td><a href="https://spectrum.ieee.org/anion-exchange-membrane-electrolyzer">IEEE Spectrum 2025</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 3.2 Merrifield Resin / SPPS -->
+  <div class="card">
+    <div class="card-hdr">3.2 — Merrifield Resin &amp; Solid Phase Peptide Synthesis (SPPS)</div>
+    <div class="card-body">
+      <p style="font-size:13px;color:#4a5a6a;line-height:1.7;margin-bottom:16px">
+        Chloromethylstyrene is the defining monomer of <strong>Merrifield resin</strong> — the foundational support for solid-phase peptide synthesis (SPPS), first developed by R.B. Merrifield in 1963. The –CH₂Cl groups on the polystyrene backbone serve as anchor points for amino acid attachment. The growing peptide chain is built on the resin, then cleaved upon completion. This is the gold standard for manufacturing therapeutic peptides, GLP-1 agonists (semaglutide, liraglutide, tirzepatide), antimicrobial peptides, and research peptides. Source: <a href="https://www.fuda-biopharm.com/material-intermediates/chloromethyl-styrene.html">Fuda Biopharm</a> | US Patent 4859736
+      </p>
+      <table>
+        <thead><tr><th>End-Product / Process</th><th>Details of Use</th><th>Key Companies</th></tr></thead>
+        <tbody>
+          <tr><td>Merrifield Resin (Classic)</td><td>Poly(CMS-co-DVB) bead resin; chlorine content 3.6–4.2 mmol/g; 50–100 mesh particle size; foundational SPPS support</td><td>Sigma-Aldrich/Merck, Gyros Protein Technologies, Bachem (Switzerland), AAPPTec (USA)</td></tr>
+          <tr><td>GLP-1 Peptide Therapeutics (Ozempic, Mounjaro)</td><td>Semaglutide, tirzepatide, liraglutide all synthesized via SPPS on Merrifield or Wang resin derived from CMS backbone</td><td>Novo Nordisk (Denmark), Eli Lilly (USA), Bachem, PolyPeptide Group</td></tr>
+          <tr><td>Antimicrobial / Antifungal Peptides</td><td>Research and clinical peptides synthesized on Merrifield resin for drug development pipelines</td><td>CDMOs: Pepmic (China), GenScript (China), Peptide 2.0 (USA)</td></tr>
+          <tr><td>mRNA Development Tools</td><td>CMS / VBC used in mRNA development and manufacturing platform reagents</td><td>Thermo Fisher, MilliporeSigma, Agilent Technologies</td></tr>
+        </tbody>
+      </table>
+      <table style="margin-top:14px">
+        <thead><tr><th>Market Segment</th><th>Global Size</th><th>CAGR</th><th>Major Manufacturers</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Peptide Synthesis Market (global)</td><td>Rapid growth driven by GLP-1 blockbusters; SPPS holds ~63% market share of synthesis methods</td><td>~10%</td><td>Bachem (CH), PolyPeptide (SE), AmbioPharm (USA), Novo Nordisk, Eli Lilly</td><td><a href="https://www.globenewswire.com/news-release/2025/02/26/3033198/0/en/Global-Peptide-Synthesis-Market-to-Surge-at-a-Tremendous-CAGR-of-10-by-2032-DelveInsight.html">DelveInsight 2025</a></td></tr>
+          <tr><td>SPPS Services Market</td><td>USD multi-billion; pharma + biotech = 48.6% of demand; CDMOs/CROs fastest growing at 10.8% CAGR</td><td>10.8% (CRO segment)</td><td>Cambrex (US), Peptide 2.0 (USA), Pepmic (China), GenScript (China)</td><td><a href="https://www.mordorintelligence.com/industry-reports/solid-phase-peptide-synthesis-services-market">Mordor Intelligence 2025</a></td></tr>
+        </tbody>
+      </table>
+      <div class="alert warning">⚠ CMS's role in peptide synthesis is indirect — via Merrifield resin intermediate. The direct buyers are SPPS resin manufacturers, not peptide CDMOs. Commercial opportunity is in supplying resin manufacturers or custom-synthesizing Merrifield resin.</div>
+    </div>
+  </div>
+
+  <!-- 3.3 Specialty Polymers -->
+  <div class="card">
+    <div class="card-hdr">3.3 — Specialty Polymers, Coatings &amp; Adhesives</div>
+    <div class="card-body">
+      <p style="font-size:13px;color:#4a5a6a;line-height:1.7;margin-bottom:16px">
+        CMS copolymerizes via its vinyl group with styrene, acrylates, acrylonitrile, and other vinyl monomers to produce functional polymers. The pendant –CH₂Cl groups enable post-polymerization modification (amination, esterification, thioetherification) giving access to high-performance coatings, adhesives, coupling agents, and specialty thermoplastics. Source: <a href="https://www.lookchem.com/casno30030-25-2.html">Lookchem</a> | <a href="https://haihangchem.com/products/vinylbenzyl-chloride-cas-30030-25-2/">Haihang Chem</a>
+      </p>
+      <table>
+        <thead><tr><th>End-Product / Polymer</th><th>Application</th><th>Key Companies</th></tr></thead>
+        <tbody>
+          <tr><td>Functional coating resins (CMS copolymers)</td><td>Coupling agents, surface modification agents, anti-corrosion coatings with enhanced adhesion</td><td>AGC (Japan), Dow (USA), Evonik (Germany)</td></tr>
+          <tr><td>Pressure-sensitive adhesives (PSA) with VBC</td><td>Acrylic emulsion PSAs with improved cross-linking via VBC comonomer</td><td>Ashland (USA), Bostik (France), Pidilite Industries (India)</td></tr>
+          <tr><td>Quaternary ammonium polymers (QAPs)</td><td>Antimicrobial coatings, water treatment flocculants, textile finishes</td><td>Multiple specialty chemical producers</td></tr>
+          <tr><td>Photographic materials</td><td>CMS-14 (para-rich) used in photographic emulsion mordants and color filter arrays</td><td>Fujifilm (Japan), Kodak (USA)</td></tr>
+          <tr><td>Sulfur-based polymers (inverse vulcanization)</td><td>CMS reacted with elemental sulfur → linear/branched sulfur polymers for battery, optical, and sorption materials</td><td>Academic / emerging; Tuball Materials</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 3.4 Research & Standards -->
+  <div class="card">
+    <div class="card-hdr">3.4 — Research, Reference Standards &amp; Emerging Applications</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Application</th><th>Specific Use</th><th>Key Buyers</th></tr></thead>
+        <tbody>
+          <tr><td>Polymer research / RAFT synthesis</td><td>Used in RAFT homopolymerization to synthesize block copolymers with controlled architecture; protein-polymer conjugates</td><td>Universities, polymer research institutes, CROs</td></tr>
+          <tr><td>Bioelectronics / flexible electronics</td><td>CMS-based hybrid polymers for flexible circuit substrates and microfluidics (emerging; lab-scale, 2024 onward)</td><td>Swiss Federal Labs, A*STAR Singapore, academic spinouts</td></tr>
+          <tr><td>Protein biology tools</td><td>VBC used in protein labeling, bead-based capture systems, affinity chromatography</td><td>Thermo Fisher, Millipore Sigma, BioRad</td></tr>
+          <tr><td>Organic synthesis intermediate</td><td>Alkylating agent; precursor to benzyl ammonium salts, benzyl esters, benzyl ethers in multi-step synthesis</td><td>Pharma API manufacturers, custom synthesis CROs</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 04 -->
+<div class="section" id="s04">
+  <div class="sec-hdr">
+    <div class="num">04</div>
+    <h2>Market <span>Analysis</span></h2>
+  </div>
+
+  <div class="alert warning"><strong>Data Note:</strong> Dedicated market data for the pure 3-CMS m-isomer (CAS 30030-25-2) is not separately reported in public market research. All market data below covers the broader Chloromethyl Styrene (CMS) class (predominantly CMS-P mixture and CMS-14), with m-isomer included therein. Pure m-isomer commands a niche research/specialty premium above bulk CMS-P prices.</div>
+
+  <!-- 4A Global -->
+  <div class="card">
+    <div class="card-hdr">4A — Global Market</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Metric</th><th>Value</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr><td>Global CMS Market Size (2023–24)</td><td>USD 85–210M (range reflects scope differences; QYResearch: USD 89.8M in 2024; VMR: USD 210M in 2023)</td><td><a href="https://www.qyresearch.com/reports/3158332/chloromethyl-styrene">QYResearch 2024</a> | <a href="https://www.verifiedmarketreports.com/product/chloromethyl-styrene-market/">Verified Market Reports 2024</a></td></tr>
+          <tr><td>Forecast (2030)</td><td>USD 111–300M (QYResearch: USD 111M by 2030; VMR: USD 300M by 2030)</td><td><a href="https://reports.valuates.com/market-reports/QYRE-Auto-2Z17369/global-chloromethyl-styrene">Valuates 2024</a></td></tr>
+          <tr><td>CAGR</td><td>3.7% (QYResearch conservative) to 5.6% (VMR broader scope)</td><td>Multiple market reports</td></tr>
+          <tr><td>Largest Application</td><td>Ion-exchange Membrane — ~37% of demand</td><td><a href="https://www.qyresearch.com/reports/3158332/chloromethyl-styrene">QYResearch</a></td></tr>
+          <tr><td>Product type split</td><td>CMS-P Mixture ~76%; CMS-14 (para-rich) ~24%</td><td><a href="https://www.qyresearch.com/reports/3158332/chloromethyl-styrene">QYResearch</a></td></tr>
+          <tr><td>Key Growth Drivers</td><td>Green hydrogen AEM electrolyzers; peptide therapeutics boom (GLP-1); specialty polymer demand; PFAS removal regulations driving anion exchange resin upgrades</td><td>Multiple sources 2024–2025</td></tr>
+          <tr><td>India Import of 4-VBC (proxy)</td><td>India imported &gt;400 metric tons of 4-VBC in 2023, a 14% YoY increase</td><td><a href="https://www.marketgrowthreports.com/market-reports/4-vinylbenzyl-chloride-market-110725">Market Growth Reports 2024</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 4B India -->
+  <div class="card">
+    <div class="card-hdr">4B — India Market</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Metric</th><th>Assessment</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr class="india-row"><td>🇮🇳 India domestic CMS production</td><td>Negligible to nil — no known commercial-scale Indian manufacturer of CMS or 3-CMS specifically</td><td>Supplier databases; market intelligence</td></tr>
+          <tr class="india-row"><td>India import dependency</td><td>~100% — essentially all CMS consumed in India is imported, primarily from Japan (AGC) and China</td><td>Proxy from 4-VBC import data; chemical trade databases</td></tr>
+          <tr class="india-row"><td>India pharma demand driver</td><td>Growing peptide CDMO sector (Divi's, Laurus Labs, Aurobindo) requires Merrifield-type resins → upstream CMS demand; GLP-1 scale-up accelerating</td><td>India pharma CDMO growth data 2024–25</td></tr>
+          <tr class="india-row"><td>India water treatment demand</td><td>India's urban water treatment expansion and pharmaceutical water standards (Schedule M revised) drive anion exchange resin demand → CMS upstream pull</td><td><a href="https://www.grandviewresearch.com/industry-analysis/ion-exchange-resins-market">Grand View Research 2025</a></td></tr>
+          <tr class="india-row"><td>Key consuming clusters</td><td>Pharma: Hyderabad (Pharmacity), Mumbai, Ahmedabad<br>Water treatment: National — Thermax (Pune), Ion Exchange India (Mumbai)<br>Specialty Chem: Ankleshwar (Gujarat), Vapi (Gujarat)</td><td>Industry geography</td></tr>
+          <tr class="india-row"><td>India green hydrogen policy</td><td>National Green Hydrogen Mission (2023) targeting 5 MT/year green H₂ by 2030 — AEM electrolyzers a potential domestic demand driver long-term</td><td>Ministry of New &amp; Renewable Energy, India 2023</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <!-- 4C Supply Landscape -->
+  <div class="card">
+    <div class="card-hdr">4C — Major Manufacturing Countries &amp; Supply Landscape</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Country</th><th>Role</th><th>Est. Share</th><th>Notes</th></tr></thead>
+        <tbody>
+          <tr><td>🇯🇵 Japan</td><td>Dominant manufacturer — AGC Seimi Chemical (subsidiary of AGC Inc.) is world's largest CMS producer</td><td><span class="share-dom">~77%</span></td><td>AGC alone holds ~77% global market share. Produces both CMS-P and CMS-14. World's highest quality.</td></tr>
+          <tr><td>🇺🇸 USA</td><td>Producer (Dow Chemical) and major consumer</td><td><span class="share-min">~10%</span></td><td>Dow is the second major global producer. Major downstream consumer for ion exchange resins.</td></tr>
+          <tr><td>🇨🇳 China</td><td>Growing producer; primarily for domestic ion exchange resin market</td><td><span class="share-min">~8–10%</span></td><td>Shandong Xingshun New Material and others; capacity expanding. Some CMME-route producers raising quality concerns.</td></tr>
+          <tr><td>🇩🇪 Germany / Europe</td><td>Consumer; LANXESS major downstream buyer for ion exchange resins</td><td><span class="share-min">&lt;5%</span></td><td>No significant European CMS production; imports from Japan/USA.</td></tr>
+          <tr class="india-row"><td>🇮🇳 India</td><td>No commercial production; import-dependent</td><td><span class="share-zero">~0% → Opportunity</span></td><td>First-mover opportunity exists; ~400 MT+ annual import demand already visible for CMS-class</td></tr>
+        </tbody>
+      </table>
+      <p style="margin-top:10px;font-size:12px;color:#6a8099">Source: <a href="https://reports.valuates.com/market-reports/QYRE-Auto-2Z17369/global-chloromethyl-styrene">Valuates / QYResearch 2024</a> | <a href="https://www.seimichemical.co.jp/eng/product/function/">AGC Seimi Chemical</a></p>
+    </div>
+  </div>
+
+  <!-- 4D Manufacturers -->
+  <div class="card">
+    <div class="card-hdr">4D — Major Global Manufacturers &amp; Suppliers</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Company</th><th>Country</th><th>Role</th><th>Website</th></tr></thead>
+        <tbody>
+          <tr><td><strong>AGC Seimi Chemical Co., Ltd.</strong></td><td>Japan</td><td>World's #1 CMS manufacturer (~77% share); produces CMS-P and CMS-14; BuyChemJapan distributor</td><td><a href="https://www.seimichemical.co.jp/eng/">seimichemical.co.jp</a></td></tr>
+          <tr><td><strong>Dow Chemical Co.</strong></td><td>USA</td><td>Major producer; also major downstream consumer (AmberLite ion exchange resins)</td><td><a href="https://www.dow.com">dow.com</a></td></tr>
+          <tr><td><strong>Shandong Xingshun New Material</strong></td><td>China</td><td>Manufacturer; growing capacity; primarily serves Chinese ion exchange resin market</td><td>Trade database listed</td></tr>
+          <tr><td><strong>Haihang Industry Co., Ltd.</strong></td><td>China</td><td>Manufacturer / exporter; CAS 30030-25-2 listed; ≥97% purity; RFQ basis</td><td><a href="https://haihangchem.com">haihangchem.com</a></td></tr>
+          <tr><td><strong>Henan Tianfu Chemical Co., Ltd.</strong></td><td>China</td><td>Manufacturer / exporter; CMS listed on Chemsrc; RFQ basis</td><td>chemsrc.com listed</td></tr>
+          <tr><td><strong>Zhongshan Xingrui Chemical</strong></td><td>China</td><td>Manufacturer / exporter; listed supplier on Chemsrc</td><td>chemsrc.com listed</td></tr>
+          <tr><td><strong>Sigma-Aldrich (Merck KGaA)</strong></td><td>Germany/USA</td><td>Research grade supplier; catalog distribution globally; key reference standard</td><td><a href="https://www.sigmaaldrich.com">sigmaaldrich.com</a></td></tr>
+          <tr><td><strong>TCI Chemicals</strong></td><td>Japan/India</td><td>Research grade supplier in India; key for lab-scale CMS supply</td><td><a href="https://www.tcichemicals.com/IN/en/">tcichemicals.com</a></td></tr>
+          <tr class="india-row"><td><strong>Fuda Biopharm</strong></td><td>India/China</td><td>Chloromethyl styrene Merrifield resin supplier; SPPS application focus</td><td><a href="https://www.fuda-biopharm.com/material-intermediates/chloromethyl-styrene.html">fuda-biopharm.com</a></td></tr>
+          <tr class="india-row"><td><strong>Thermax Limited</strong></td><td>India</td><td>Major Indian ion exchange resin manufacturer — downstream CMS consumer; potential long-term manufacturing partner</td><td><a href="https://www.thermaxglobal.com">thermaxglobal.com</a></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 05 -->
+<div class="section" id="s05">
+  <div class="sec-hdr">
+    <div class="num">05</div>
+    <h2>Pricing <span>Intelligence</span></h2>
+  </div>
+
+  <div class="alert warning"><strong>Price Note:</strong> Bulk industrial CMS pricing (AGC/Dow) is not publicly disclosed — available only via direct RFQ/contract. Prices below are compiled from research-grade catalog listings and estimated via comparison with similar specialty chlorinated monomers. Cold-chain logistics add significantly to India landed cost.</div>
+
+  <div class="card">
+    <div class="card-hdr">Price by Quantity Scale</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Quantity Scale</th><th>Price Range (USD)</th><th>Approx. INR Equivalent</th><th>Grade</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr>
+            <td><strong>Small (1–100 g)</strong><br>Lab / Research</td>
+            <td>USD 30–150/g (research grade, pure m-isomer)<br>USD 5–20/g (CMS-P mixture, research)</td>
+            <td>₹2,500–₹12,500/g (pure m-isomer)<br>₹400–₹1,650/g (mixture)</td>
+            <td>≥97% purity; pure m-isomer or CMS-P</td>
+            <td>Sigma-Aldrich catalog estimate; TCI Chemicals proxy</td>
+          </tr>
+          <tr>
+            <td><strong>Medium (1–50 kg)</strong><br>CRO / Pilot Scale</td>
+            <td>USD 500–2,000/kg (CMS-P mixture, RFQ)<br>USD 2,000–5,000/kg (pure m-isomer)</td>
+            <td>₹41,500–₹1,65,000/kg (CMS-P)<br>₹1,65,000–₹4,15,000/kg (pure m)</td>
+            <td>≥95–97%, stabilized</td>
+            <td>Estimated from Haihang Chem + comparable benzylic chloride monomers</td>
+          </tr>
+          <tr>
+            <td><strong>Large (&gt;100 kg / MT)</strong><br>Bulk Industrial (CMS-P)</td>
+            <td>USD 200–600/kg FOB (CMS-P bulk; AGC/Dow contract basis)</td>
+            <td>₹16,500–₹50,000/kg FOB; add 20–30% for India landed</td>
+            <td>CMS-P (m/p mixture), industrial grade</td>
+            <td>Proxy from QYResearch avg pricing + Dow/AGC trade intelligence; <a href="https://www.qyresearch.com/reports/3158332/chloromethyl-styrene">QYResearch 2024</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Price Trend &amp; India Cost Factors</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Metric</th><th>Assessment</th></tr></thead>
+        <tbody>
+          <tr><td>Price Trend Direction</td><td><span style="background:#fff8e1;color:#e65100;padding:2px 8px;border-radius:4px;font-size:11px;font-weight:700">STABLE TO INCREASING</span> — Driven by rising AEM electrolyzer demand and peptide synthesis resin supply tightness</td></tr>
+          <tr><td>Styrene Feedstock Volatility</td><td>Styrene (key VT precursor) saw 26% peak-to-trough price swing in 2024–2025 — compresses margins for non-vertically integrated producers. Source: <a href="https://www.mordorintelligence.com/industry-reports/ion-exchange-resin-market">Mordor Intelligence 2026</a></td></tr>
+          <tr><td>India Import Cost Additions</td><td>Add 20–30% to FOB price: Basic Customs Duty (~7.5–10% for HS 2903.99) + IGST 18% + freight + cold-chain logistics + insurance. Net landed cost 35–50% above FOB.</td></tr>
+          <tr><td>Currency Risk</td><td>USD/INR fluctuation significant; Japanese Yen/INR relevant for AGC supply. Hedge currency exposure on larger orders.</td></tr>
+          <tr><td>Supply Concentration Risk</td><td>AGC controls ~77% of global CMS supply — price-setting power. Any AGC production disruption = price spike. Alternative: Chinese suppliers (lower price, quality verification required).</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 06 -->
+<div class="section" id="s06">
+  <div class="sec-hdr">
+    <div class="num">06</div>
+    <h2>Regulatory, Licensing &amp; <span>Compliance</span></h2>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Global Regulatory Overview</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Country / Region</th><th>Regulatory Body</th><th>Classification</th><th>License / Permit Required</th><th>Certification</th><th>Key Restrictions</th><th>Source</th></tr></thead>
+        <tbody>
+          <tr class="india-row"><td>🇮🇳 <strong>INDIA</strong></td><td>CPCB / State PCBs; DGFT; MoEFCC; CDSCO (if pharma)</td><td>Hazardous chemical (corrosive, toxic, aquatic hazard) under MSIHC Rules 1989; UN 3265, Class 8</td><td>IEC (DGFT) for import/export; Hazardous chemical license (MSIHC Rules 1989); Factory License; CTO/CTE from State PCB</td><td>GMP (CDSCO) if pharma supply; ISO 9001 for commercial supply; SDS required</td><td>Corrosive — proper storage, PPE mandatory; Class 8 transport regulations; environmental discharge restrictions</td><td><a href="https://chemindia.chemicals.gov.in">chemindia.chemicals.gov.in</a></td></tr>
+          <tr><td>🇺🇸 USA</td><td>EPA (TSCA); OSHA; DOT</td><td>Listed on TSCA Inventory; Hazardous material (corrosive, irritant); DOT Class 8</td><td>TSCA compliance (PMN if new use); EPA chemical data reporting if large volume; OSHA HazCom compliance</td><td>SDS per OSHA HazCom 2012 (GHS-aligned); DOT shipping papers; RCRA compliance for waste</td><td>Potential TRI reporting if used above thresholds; proper waste disposal under RCRA</td><td>EPA TSCA</td></tr>
+          <tr><td>🇪🇺 European Union</td><td>ECHA (REACH); CLP Regulation</td><td>CLP: Acute Tox. 4 (oral), Skin Corr. 1A, Skin Sens. 1, Aquatic Acute 1; No SVHC status found</td><td>REACH registration required if importing/manufacturing &gt;1 tonne/year; CLP C&amp;L Inventory notification</td><td>SDS per REACH Annex II; GHS-CLP labelling; CE compliance for formulated products</td><td>Biocidal Products Regulation if antimicrobial claim; PFAS not applicable</td><td><a href="https://echa.europa.eu">echa.europa.eu</a></td></tr>
+          <tr><td>🇨🇳 China</td><td>MEE; MIIT; SAMR</td><td>Standard industrial chemical; subject to New Chemical Substances Management Regulation (MEP Order 7)</td><td>Chemical substance registration if new to IECSC; standard import/export documentation</td><td>China GBZ/CLP alignment; SDS in Mandarin; standard trade certification</td><td>Environmental discharge standards; growing chemical safety law enforcement</td><td>MEE China</td></tr>
+          <tr><td>🇯🇵 Japan</td><td>METI; MHLW; JETOC</td><td>Listed on ENCS (Existing &amp; New Chemical Substances); Class 2 chemical substance</td><td>Chemical Substances Control Law (CSCL) compliance; notification if new industrial use exceeds thresholds</td><td>PRTR reporting above threshold; GHS-aligned SDS</td><td>Discharge monitoring; occupational exposure limits apply</td><td>METI Japan</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">🇮🇳 India — Detailed Regulatory Sub-Section</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Requirement</th><th>Details</th></tr></thead>
+        <tbody>
+          <tr class="india-row"><td>Manufacturing License</td><td>Factory License from State Factories Inspectorate; Environment Clearance (EC) under EIA Notification if above threshold scale; Consent to Establish (CTE) and Consent to Operate (CTO) from State Pollution Control Board; compliance with MSIHC Rules 1989 for hazardous chemicals handling</td></tr>
+          <tr class="india-row"><td>Import Permission</td><td>IEC (Import Export Code from DGFT) mandatory. CMS is not a specifically controlled or SCOMET-restricted item. Import policy: Free import under ITC-HS 2903 99 90. Basic Customs Duty + IGST applicable. UN 3265 (Class 8) transport documentation required. Cold-chain compliance to be documented.</td></tr>
+          <tr class="india-row"><td>Export Permission</td><td>IEC required; Export Declaration to customs; No SCOMET restriction expected (non-strategic chemical). DGFT notification compliance for export value reporting.</td></tr>
+          <tr class="india-row"><td>Storage &amp; Handling</td><td>MSIHC Rules 1989 compliance; GHS-aligned SDS mandatory in English/Hindi; corrosive chemical storage requirements (segregation from incompatibles — oxidizers, bases, water); PPE: full-face respirator, gloves, goggles as per GHS labelling; TBC-stabilized stock required; storage below 20°C recommended</td></tr>
+          <tr class="india-row"><td>Pharma / CRO Supply</td><td>If sold for use as pharmaceutical intermediate or API: CDSCO Drug License applicable; GMP (Schedule M) compliance required; WHO-GMP or US FDA/EU GMP if for export-oriented pharma customers</td></tr>
+          <tr class="india-row"><td>Environmental</td><td>WGK Germany = 3 (highly hazardous to water) — equivalent Indian classification applies; CPCB hazardous waste disposal norms for CMS-contaminated waste; Aquatic toxicity H400 — no direct discharge to water bodies</td></tr>
+        </tbody>
+      </table>
+      <div class="alert success" style="margin-top:14px">
+        ✅ <strong>India Regulatory Summary:</strong> 3-Chloromethylstyrene (CMS) is NOT a scheduled/controlled substance, drug precursor, or SCOMET item in India. It can be legally imported, stored, and traded with standard chemical company registrations (IEC, GST registration, Factory License, State PCB consent). For pharma customers, additional CDSCO/GMP compliance is required. Regulatory pathway is standard for an industrial hazardous chemical — no exceptional barriers.
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 07 -->
+<div class="section" id="s07">
+  <div class="sec-hdr">
+    <div class="num">07</div>
+    <h2>Potential Customers &amp; <span>Target Companies</span></h2>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">7A — Indian Target Companies (Minimum 10)</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Company</th><th>Segment</th><th>Location</th><th>Why a Target</th><th>Website</th></tr></thead>
+        <tbody>
+          <tr class="india-row"><td><strong>Thermax Limited</strong></td><td>Ion Exchange Resins / Water Treatment</td><td>Pune, Maharashtra</td><td>Major Indian manufacturer of anion and cation exchange resins; requires CMS as primary monomer for anion exchange resin production — highest-volume potential Indian customer</td><td><a href="https://www.thermaxglobal.com">thermaxglobal.com</a></td></tr>
+          <tr class="india-row"><td><strong>Ion Exchange (India) Ltd.</strong></td><td>Ion Exchange Resins</td><td>Mumbai, Maharashtra</td><td>India's largest ion exchange resin company; manufactures resins for water treatment, pharma, food; direct consumer of CMS for anion resin synthesis</td><td><a href="https://www.ionexchangeindia.com">ionexchangeindia.com</a></td></tr>
+          <tr class="india-row"><td><strong>Laurus Labs Ltd.</strong></td><td>API / Pharma CDMO</td><td>Hyderabad, Telangana</td><td>Peptide synthesis capabilities; growing GLP-1 CDMO ambitions; requires Merrifield resin (CMS-derived) for SPPS-based peptide manufacturing pipeline</td><td><a href="https://www.lauruslabs.com">lauruslabs.com</a></td></tr>
+          <tr class="india-row"><td><strong>Divi's Laboratories Ltd.</strong></td><td>API / CDMO</td><td>Hyderabad, Telangana</td><td>World-class peptide API manufacturer; expanding into peptide synthesis for GLP-1; upstream CMS/Merrifield resin demand will scale with capacity expansion</td><td><a href="https://www.divislabs.com">divislabs.com</a></td></tr>
+          <tr class="india-row"><td><strong>Syngene International Ltd.</strong></td><td>CRO / CDMO</td><td>Bengaluru, Karnataka</td><td>Contract research for global pharma; peptide synthesis capabilities; buys specialty monomers and resins for custom synthesis programs</td><td><a href="https://www.syngeneintl.com">syngeneintl.com</a></td></tr>
+          <tr class="india-row"><td><strong>Aarthi Drugs Ltd.</strong></td><td>API / Intermediates</td><td>Mumbai, Maharashtra</td><td>Specialty chemical and API intermediate manufacturer; potential buyer for CMS as organic synthesis intermediate and alkylating agent in custom synthesis</td><td><a href="https://www.aarthidrugs.com">aarthidrugs.com</a></td></tr>
+          <tr class="india-row"><td><strong>Aarti Industries Ltd.</strong></td><td>Specialty Chemicals</td><td>Vapi, Gujarat</td><td>Major specialty chemical and pharma intermediate producer; potential buyer of CMS for production of quaternary ammonium compounds, coupling agents, and polymer intermediates</td><td><a href="https://www.aarti-industries.com">aarti-industries.com</a></td></tr>
+          <tr class="india-row"><td><strong>Neuland Laboratories Ltd.</strong></td><td>API / CDMO</td><td>Hyderabad, Telangana</td><td>Complex API synthesis including peptides; potential buyer for CMS-derived Merrifield resin for SPPS scale-up operations</td><td><a href="https://www.neulandlabs.com">neulandlabs.com</a></td></tr>
+          <tr class="india-row"><td><strong>Pidilite Industries Ltd.</strong></td><td>Adhesives / Specialty Polymers</td><td>Mumbai, Maharashtra</td><td>India's largest adhesives and polymer company; CMS as comonomer in acrylic PSA and specialty adhesive formulations with improved crosslinking</td><td><a href="https://www.pidilite.com">pidilite.com</a></td></tr>
+          <tr class="india-row"><td><strong>Sudarshan Chemical Industries</strong></td><td>Specialty Chemicals / Coatings</td><td>Pune, Maharashtra</td><td>Specialty coating and polymer additive manufacturer; CMS copolymers for functional coating resins and coupling agents</td><td><a href="https://www.sudarshan.com">sudarshan.com</a></td></tr>
+          <tr class="india-row"><td><strong>NICCO Corporation</strong></td><td>Ion Exchange / Water Treatment</td><td>Kolkata / Pan-India</td><td>Ion exchange resin buyer and water treatment solutions provider; potential intermediate-scale CMS customer</td><td>Trade listed</td></tr>
+          <tr class="india-row"><td><strong>Hester Biosciences / Biopharmaceuticals CROs</strong></td><td>Biopharma Research</td><td>Gujarat / Bengaluru</td><td>Growing biopharma R&amp;D sector using CMS in protein biology tools, bead-based assays, and research reagents</td><td>Sector-wide</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">7B — Global Target Companies</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Company</th><th>Country</th><th>Segment</th><th>Why a Target</th></tr></thead>
+        <tbody>
+          <tr><td><strong>LANXESS AG</strong></td><td>Germany</td><td>Ion Exchange Resins</td><td>Major global ion exchange resin manufacturer (Lewatit brand); large-scale CMS buyer for anion exchange resin production; seeking supply diversification from AGC</td></tr>
+          <tr><td><strong>DuPont de Nemours (AmberLite)</strong></td><td>USA</td><td>Ion Exchange Resins / Green H₂</td><td>Major ion exchange resin producer; new AmberLite P2X110 for PEM electrolysis; CMS buyer for anion exchange resin and membrane production</td></tr>
+          <tr><td><strong>Bachem AG</strong></td><td>Switzerland</td><td>Peptide CDMO</td><td>World's leading peptide synthesis CDMO; massive Merrifield/Wang resin consumer driven by GLP-1 blockbuster supply contracts (USD 1B+ CHF investment)</td></tr>
+          <tr><td><strong>Enapter GmbH</strong></td><td>Germany</td><td>AEM Electrolyzers</td><td>Commercial MW-scale AEM electrolyzer manufacturer; AEM polymer uses CMS-derived quaternized polymers; potential direct or resin-intermediate buyer</td></tr>
+          <tr><td><strong>Ecolectro Inc.</strong></td><td>USA</td><td>AEM / Green Hydrogen</td><td>PFAS-free, iridium-free AEM platform backed by Michelin; CMS-derived AEM backbone a likely core material</td></tr>
+          <tr><td><strong>PolyPeptide Group AB</strong></td><td>Sweden</td><td>Peptide CDMO</td><td>Major SPPS-based peptide manufacturer; large-scale Merrifield resin consumer; CMS upstream buyer</td></tr>
+          <tr><td><strong>Sigma-Aldrich (Merck KGaA)</strong></td><td>Germany</td><td>Research Chemicals / Catalog</td><td>Global catalog supplier; bulk procurement of CMS for resale; research-grade and technical grade procurement from specialty suppliers</td></tr>
+          <tr><td><strong>Purolite Corporation (Ecolab)</strong></td><td>USA / UK</td><td>Ion Exchange Resins</td><td>Major specialty ion exchange resin manufacturer; opened new manufacturing in China for APAC demand; CMS buyer for anion resin production</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 08 -->
+<div class="section" id="s08">
+  <div class="sec-hdr">
+    <div class="num">08</div>
+    <h2>Strategic Business <span>Frameworks</span></h2>
+  </div>
+
+  <!-- SWOT -->
+  <div class="card">
+    <div class="card-hdr">8A — SWOT Analysis</div>
+    <div class="card-body">
+      <div class="swot">
+        <div class="swot-cell sw">
+          <h3>💪 STRENGTHS</h3>
+          <ul>
+            <li>AGC/Japan supply gives access to highest-quality CMS-P globally via import</li>
+            <li>Existing pharma and specialty chemical customer relationships in India</li>
+            <li>Company spans import, trading, CRO — multiple entry modes available</li>
+            <li>No meaningful Indian competitor currently in CMS supply</li>
+            <li>Low regulatory barrier for import and domestic trading</li>
+            <li>India's growing peptide CDMO and ion exchange resin sectors create natural customer base</li>
+          </ul>
+        </div>
+        <div class="swot-cell wk">
+          <h3>⚠ WEAKNESSES</h3>
+          <ul>
+            <li>Zero domestic Indian production — import-dependent at start</li>
+            <li>High supply concentration: AGC controls 77% — single-source risk</li>
+            <li>Corrosive, Class 8 hazardous material — requires specialized logistics and storage</li>
+            <li>Polymerization risk during storage — TBC-stabilized stock mandatory, limited shelf life</li>
+            <li>Limited public market data — customer demand harder to pre-validate</li>
+            <li>Technical complexity — requires chemist expertise for customer support</li>
+          </ul>
+        </div>
+        <div class="swot-cell op">
+          <h3>🚀 OPPORTUNITIES</h3>
+          <ul>
+            <li>India Green Hydrogen Mission — AEM electrolyzer demand long-term pull</li>
+            <li>GLP-1 peptide boom → Merrifield resin demand surge → CMS upstream pull</li>
+            <li>No Indian distributor currently positioned as CMS specialist — first mover advantage</li>
+            <li>Supply diversification from AGC (Japan) opportunity for European/US buyers post-AGC concentration concern</li>
+            <li>India's water treatment expansion drives anion exchange resin demand</li>
+            <li>CMS-based sulfur polymer research = emerging green chemistry application</li>
+          </ul>
+        </div>
+        <div class="swot-cell th">
+          <h3>⚡ THREATS</h3>
+          <ul>
+            <li>AGC pricing power — as ~77% market controller, can set unfavorable terms</li>
+            <li>Chinese suppliers offer lower-cost CMS-P (quality validation needed)</li>
+            <li>Styrene feedstock price volatility (26% swing in 2024–25) impacts supply cost</li>
+            <li>Hazardous materials regulations could tighten (H314 corrosive classification)</li>
+            <li>CMME-route CMS from some Chinese producers — reputational/quality risk if not screened</li>
+            <li>AEM electrolyzer technology remains pre-commercial scale — uncertain timeline</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PORTER'S -->
+  <div class="card">
+    <div class="card-hdr">8B — Porter's Five Forces</div>
+    <div class="card-body">
+      <div class="porter-grid">
+        <div class="force red">
+          <h4>Bargaining Power of Suppliers</h4>
+          <div class="lvl high">● HIGH</div>
+          <p>AGC controls ~77% of global CMS supply. This is an extreme supplier concentration — essentially oligopoly with AGC as price-setter. Switching to Chinese suppliers is possible but requires quality audit. India has zero domestic production capability currently.</p>
+        </div>
+        <div class="force orange">
+          <h4>Competitive Rivalry</h4>
+          <div class="lvl med">● MEDIUM</div>
+          <p>Very few India-based CMS specialty distributors. Globally, competition is between AGC, Dow, and Chinese suppliers. In India domestic market, virtually no direct CMS specialty distributor exists — low rivalry for a first mover.</p>
+        </div>
+        <div class="force orange">
+          <h4>Threat of New Entrants</h4>
+          <div class="lvl med">● MEDIUM</div>
+          <p>Capital-moderate barrier: import + distribution requires hazmat capability and technical expertise, not high CapEx. Indian chemical distributors could enter. Manufacturing entry is higher-barrier (chlorination chemistry, corrosion-resistant plant).</p>
+        </div>
+        <div class="force green">
+          <h4>Bargaining Power of Buyers</h4>
+          <div class="lvl low">● LOW–MEDIUM</div>
+          <p>Ion exchange resin manufacturers (Thermax, Ion Exchange India) buy in larger volumes and have leverage. Research/CRO customers are price-sensitive but low-volume. Pharma CDMO buyers (peptide synthesis) value quality and reliability over price — low power, high stickiness.</p>
+        </div>
+        <div class="force green">
+          <h4>Threat of Substitutes</h4>
+          <div class="lvl low">● LOW</div>
+          <p>For anion exchange resins and Merrifield resin: CMS has no direct substitute — it is THE defining monomer for these applications. For adhesive/coating applications: some substitution with other functional monomers possible. Overall: low substitution risk in core applications.</p>
+        </div>
+        <div class="force orange">
+          <h4>Overall Market Attractiveness</h4>
+          <div class="lvl med">● MODERATE–FAVORABLE</div>
+          <p>Specialty chemical with clear, growing end-market pull. Low substitution risk. First-mover advantage in Indian market. Primary challenge is supplier concentration (AGC) and building minimum viable customer base. Net: favorable entry proposition.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- PESTLE -->
+  <div class="card">
+    <div class="card-hdr">8C — PESTLE Analysis</div>
+    <div class="card-body">
+      <div class="pestle-grid">
+        <div class="pestle-cell">
+          <h4>🏛 Political</h4>
+          <ul>
+            <li>India National Green Hydrogen Mission — AEM electrolyzer demand pull</li>
+            <li>"Make in India" push incentivizes domestic chemical production with PLI schemes</li>
+            <li>Geopolitical: Japan-US-India alignment reduces supply risk from AGC route</li>
+            <li>China CMS producers: potential trade friction / quality concerns (post-COVID supply chain rewiring)</li>
+            <li>US PFAS regulations driving anion exchange resin upgrades (EPA mandate by 2029)</li>
+          </ul>
+        </div>
+        <div class="pestle-cell">
+          <h4>📊 Economic</h4>
+          <ul>
+            <li>India pharma/CDMO growing at 10–15% CAGR — peptide synthesis demand expanding</li>
+            <li>India water treatment capex expanding (urban/industrial)</li>
+            <li>Styrene feedstock price volatility (26% swing 2024–25) — input cost risk</li>
+            <li>INR/JPY/USD fluctuation adds import cost uncertainty</li>
+            <li>GLP-1 blockbuster revenues ($18B+ capex by Eli Lilly alone) driving peptide resin demand globally</li>
+          </ul>
+        </div>
+        <div class="pestle-cell">
+          <h4>👥 Social</h4>
+          <ul>
+            <li>Obesity/diabetes epidemic driving GLP-1 peptide demand (social megatrend)</li>
+            <li>Clean water access priority in India — ion exchange resin demand</li>
+            <li>Green/clean energy awareness — AEM electrolyzer narrative</li>
+            <li>ESG mandates pushing companies toward sustainable chemistry alternatives</li>
+          </ul>
+        </div>
+        <div class="pestle-cell">
+          <h4>🔬 Technological</h4>
+          <ul>
+            <li>RAFT polymerization unlocks new CMS-derived block copolymer architectures</li>
+            <li>AEM electrolyzer technology advancing rapidly (Enapter, Ecolectro, MW-scale by 2025)</li>
+            <li>Microwave SPPS automation (Liberty Blue) accelerating peptide resin demand</li>
+            <li>Sulfur-polymer chemistry (inverse vulcanization) emerging application for CMS</li>
+            <li>Bioelectronics / flexible circuits (emerging R&amp;D, 2024+)</li>
+          </ul>
+        </div>
+        <div class="pestle-cell">
+          <h4>⚖️ Legal &amp; Regulatory</h4>
+          <ul>
+            <li>GHS Class 8 (corrosive) — adds compliance cost but not prohibitive for specialty distributor</li>
+            <li>REACH registration required for EU market if &gt;1 tonne/year — manageable cost</li>
+            <li>MSIHC Rules 1989 (India) — hazardous chemical compliance cost moderate</li>
+            <li>CMME-based CMS (Route 2) faces phase-out in regulated markets — quality differentiation opportunity</li>
+            <li>No SCOMET restriction in India; no DEA scheduling globally</li>
+          </ul>
+        </div>
+        <div class="pestle-cell">
+          <h4>🌿 Environmental</h4>
+          <ul>
+            <li>WGK Germany = 3 (highly hazardous to water) — cold-chain, spill prevention priority</li>
+            <li>H400 aquatic toxicity — stringent wastewater disposal requirements</li>
+            <li>Green synthesis routes (VT chlorination preferred over CMME) align with ESG</li>
+            <li>AEM electrolyzers (CMS-derived) are a GREEN application — positive ESG narrative</li>
+            <li>Merrifield resin waste (post-synthesis) — solvent recovery and resin recycling are active areas</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- BCG -->
+  <div class="card">
+    <div class="card-hdr">8D — BCG Matrix Classification</div>
+    <div class="card-body">
+      <div class="bcg">
+        <div class="bcg-cell star-cell">
+          <h4>⭐ STAR</h4>
+          <p>AGC's CMS-14 (para-rich, photographic/high-value polymer) — established product, premium segment with growing semiconductor/photographic demand</p>
+        </div>
+        <div class="bcg-cell qm-cell">
+          <h4>❓ QUESTION MARK — OUR POSITION (3-CMS / CMS-P)</h4>
+          <p>High-growth end markets (AEM electrolyzers, GLP-1 peptide resins) but low current market share in India. Low market penetration but clear growth pull. Strategic investment in customer development justified — target to move toward Star within 3–5 years.</p>
+        </div>
+        <div class="bcg-cell cow-cell">
+          <h4>🐄 CASH COW</h4>
+          <p>CMS-P bulk supply to established ion exchange resin manufacturers — stable, recurring demand, lower margin specialty chemical</p>
+        </div>
+        <div class="bcg-cell dog-cell">
+          <h4>🐕 DOG</h4>
+          <p>Commodity chlorinated monomers without bifunctionality — low growth, easily substituted</p>
+        </div>
+      </div>
+      <p style="font-size:12.5px;color:#4a5a6a;line-height:1.6;margin-top:10px">3-Chloromethylstyrene sits as a <strong>Question Mark</strong>: operating in genuinely high-growth end markets (AEM electrolyzers as a CAGR 30%+ sector; GLP-1 peptide resin as a CAGR 10%+ sector) but with India-side commercial presence near zero. Strategic entry now captures first-mover advantage as these markets scale.</p>
+    </div>
+  </div>
+
+  <!-- ANSOFF -->
+  <div class="card">
+    <div class="card-hdr">8E — Ansoff Matrix — Recommended Strategy</div>
+    <div class="card-body">
+      <div class="ansoff">
+        <div class="ansoff-cell">
+          <span class="tag na">Not Applicable</span>
+          <h4>Market Penetration</h4>
+          <p>Sell existing product to existing market. Not applicable — no current CMS presence. No established customer base in this product category.</p>
+        </div>
+        <div class="ansoff-cell" style="border:2px solid #43a047">
+          <span class="tag recommended">✅ RECOMMENDED — Immediate</span>
+          <h4>Market Development</h4>
+          <p>Leverage existing pharma, water treatment, and specialty chemical customer relationships to introduce CMS as a new product. Lowest risk, lowest cost entry. Anchor customers: Thermax, Ion Exchange India, Laurus Labs. Supply quality-assured CMS-P from AGC Japan.</p>
+        </div>
+        <div class="ansoff-cell" style="border:2px solid #1565c0">
+          <span class="tag medterm">✅ RECOMMENDED — Medium-term</span>
+          <h4>Product Development</h4>
+          <p>Develop pure 3-CMS (m-isomer) specialty grade for pharma CRO and peptide synthesis customers who require isomer purity &gt;97%. Source from Chinese specialty producers with quality audit, or explore contract manufacturing. Differentiation play.</p>
+        </div>
+        <div class="ansoff-cell">
+          <span class="tag cautious">⚠ Long-term / Cautious</span>
+          <h4>Diversification</h4>
+          <p>Manufacturing of CMS in India (VT chlorination route). High CapEx, technical complexity. Only viable after strong customer base established and VT supply chain resolved. 4–7 year horizon if pursued.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- VALUE CHAIN -->
+  <div class="card">
+    <div class="card-hdr">8F — Value Chain Analysis</div>
+    <div class="card-body">
+      <div class="vc-flow">
+        <div class="vc-step">Vinyltoluene / Styrene<br>(Feedstock)</div>
+        <div class="vc-arrow">→</div>
+        <div class="vc-step">CMS Synthesis<br>(Chlorination)</div>
+        <div class="vc-arrow">→</div>
+        <div class="vc-step active">Sourcing &amp; Import<br>(Immediate)</div>
+        <div class="vc-arrow">→</div>
+        <div class="vc-step active">Quality Testing<br>(CoA, GC purity)</div>
+        <div class="vc-arrow">→</div>
+        <div class="vc-step active">Distribution<br>(India domestic)</div>
+        <div class="vc-arrow">→</div>
+        <div class="vc-step active">CRO / R&amp;D Supply</div>
+        <div class="vc-arrow">→</div>
+        <div class="vc-step active">Export<br>(Opportunistic)</div>
+        <div class="vc-arrow">→</div>
+        <div class="vc-step">End Customer<br>(IER, SPPS, AEM)</div>
+      </div>
+      <p style="font-size:11px;color:#6a8099;margin-bottom:14px">Blue = Recommended participation | Gray = Customer or partner territory</p>
+      <table>
+        <thead><tr><th>Value Chain Stage</th><th>Opportunity</th><th>Timeline</th></tr></thead>
+        <tbody>
+          <tr><td>Feedstock (VT)</td><td>No participation — feedstock is imported raw material for manufacturers; not relevant for trading entry</td><td>N/A</td></tr>
+          <tr><td>Sourcing &amp; Import</td><td>Source CMS-P from AGC Japan (quality assured) and/or audited Chinese suppliers; cold-chain maintained; quality-assured supply to Indian customers</td><td>Immediate</td></tr>
+          <tr><td>Quality Testing</td><td>Receive with CoA; validate GC purity and isomer ratio in-house or via third-party NABL lab; critical for pharma customers</td><td>Immediate</td></tr>
+          <tr><td>Domestic Distribution</td><td>Supply Thermax, Ion Exchange India, Laurus Labs, Syngene, and research labs; build recurring supply relationships</td><td>Immediate – Month 3</td></tr>
+          <tr><td>CRO / R&amp;D Support</td><td>Supply 97%+ pure m-isomer with full characterization for pharma R&amp;D and peptide chemistry CRO programs</td><td>Short-term – Month 3–6</td></tr>
+          <tr><td>Export</td><td>Re-export to SE Asia, Middle East; supply to Japan/EU pharma seeking supply chain diversification from AGC dependency</td><td>Medium-term – Month 6–12</td></tr>
+          <tr><td>Manufacturing</td><td>VT chlorination route: requires corrosion-resistant plant, Cl₂ handling expertise. Only viable after sustained customer base and volume justification. Consider CSIR/IIT partnership for process development.</td><td>Long-term – 4–7 years</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 09 -->
+<div class="section" id="s09">
+  <div class="sec-hdr">
+    <div class="num">09</div>
+    <h2>Feasibility Summary &amp; <span>Management Recommendation</span></h2>
+  </div>
+
+  <div class="verdict">
+    <h3>✅ CONDITIONAL — Recommended for Entry</h3>
+    <p>
+      3-Chloromethylstyrene (CMS / m-CMS) is a strategically positioned specialty monomer with strong application pull in three high-growth sectors: (1) ion exchange membranes and resins (green hydrogen AEM electrolyzers + water treatment), (2) Merrifield resin / SPPS for the booming GLP-1 peptide therapeutics market, and (3) specialty polymer modifications. The India market is completely import-dependent with no domestic supplier currently positioned as a CMS specialist. The global CMS market (USD 90–210M, growing at 3.7–5.6% CAGR) is dominated by AGC (Japan, 77% share) — creating supply diversification interest among European and US buyers. Entry is conditional on: (a) securing at least 2 anchor customers (Thermax or Ion Exchange India for anion resin applications; Laurus Labs or Syngene for SPPS/pharma) before committing to significant inventory, and (b) setting up cold-chain compliant storage (UN 3265, Class 8 requirements). First-mover advantage in India's emerging CMS distribution space is a compelling rationale.
+    </p>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Recommended Business Mode (Priority Order)</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Mode</th><th>Recommendation</th><th>Rationale</th></tr></thead>
+        <tbody>
+          <tr><td>🔵 Import &amp; Domestic Trading</td><td><span class="tag start">✅ Start Immediately</span></td><td>Lowest capital, test demand with Indian ion exchange resin manufacturers and pharma CROs; establish supply chain credibility with AGC Japan as primary source</td></tr>
+          <tr><td>🔵 Sourcing &amp; Marketing</td><td><span class="tag start">✅ Start Immediately</span></td><td>Identify 3–5 anchor customers; supply CMS-P (mixture) for ion exchange applications and pure m-CMS for pharma CRO; build brand as quality India CMS specialist</td></tr>
+          <tr><td>🟡 CRO / R&amp;D Support</td><td><span class="tag medterm">✅ Short-term</span></td><td>Supply 97%+ m-CMS with CoA and technical support to peptide synthesis CROs and pharma R&amp;D labs; higher margin per kg than bulk CMS-P</td></tr>
+          <tr><td>🟡 Export</td><td><span class="tag opportunistic">⚡ Opportunistic</span></td><td>If sourcing CMS-P at competitive rates from China (quality-audited), re-export to SE Asia / Middle East; direct export to EU/Japan pharma seeking AGC alternatives</td></tr>
+          <tr><td>🔴 Manufacturing</td><td><span class="tag longterm">⏳ Long-term (4–7 yrs)</span></td><td>VT chlorination route feasible in India given existing chlor-alkali base; only viable after sustained customer base (&gt;50 MT/year demand) and CapEx justification; explore CSIR-NCL or IIT Bombay process partnership</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Key Risks to Monitor</div>
+    <div class="card-body">
+      <table>
+        <thead><tr><th>Risk</th><th>Level</th><th>Mitigation</th></tr></thead>
+        <tbody>
+          <tr><td>AGC supply concentration (~77% share) — pricing power and supply disruption risk</td><td><span class="risk-high">HIGH</span></td><td>Qualify 2 Chinese suppliers (Haihang Chem, Henan Tianfu) as backup; maintain 2–3 month safety stock; negotiate annual supply agreement with AGC</td></tr>
+          <tr><td>Hazardous material handling — Class 8 corrosive, H314, H400 aquatic toxicity</td><td><span class="risk-high">HIGH</span></td><td>Invest in UN 3265 compliant cold storage (-20°C); train staff in corrosive chemical handling; appoint qualified hazmat logistics partner; maintain insurance</td></tr>
+          <tr><td>Polymerization during storage — shelf life risk, product loss</td><td><span class="risk-med">MEDIUM</span></td><td>Source TBC-stabilized stock only; maintain cold-chain; first-in-first-out inventory management; maximum 6-month holding period</td></tr>
+          <tr><td>Styrene feedstock price volatility — affects CMS input cost</td><td><span class="risk-med">MEDIUM</span></td><td>Price contracts with customers indexed to styrene price; quarterly pricing reviews; maintain pricing flexibility in supply agreements</td></tr>
+          <tr><td>Customer qualification lead time — pharma customers require extensive vendor approval</td><td><span class="risk-med">MEDIUM</span></td><td>Start with research/CRO customers (shorter approval cycle); begin pharma manufacturer qualification process early (6–18 month process); target non-regulated applications initially</td></tr>
+          <tr><td>CMME-route CMS from China — quality/safety contamination risk</td><td><span class="risk-med">MEDIUM</span></td><td>Third-party audit of Chinese suppliers; test for CMME residuals before accepting; prefer AGC Japan for pharma-grade supply</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="card-hdr">Suggested Next Steps</div>
+    <div class="card-body">
+      <div class="steps">
+        <div class="step">
+          <div class="num">1</div>
+          <div class="content">
+            <strong>Customer Validation (Month 1–2)</strong>
+            <span>Approach Thermax Limited and Ion Exchange India for CMS-P RFQ interest; approach Laurus Labs / Syngene for m-CMS pure grade inquiry; assess volumes, purity requirements, and price sensitivity</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">2</div>
+          <div class="content">
+            <strong>Supplier Qualification (Month 1–3)</strong>
+            <span>Initiate contact with AGC Seimi Chemical (via BuyChemJapan / direct); obtain CMS-P and CMS-14 CoA, MSDS, and indicative pricing. Simultaneously audit 1–2 Chinese suppliers (Haihang Chem, Henan Tianfu) for backup supply at competitive rates</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">3</div>
+          <div class="content">
+            <strong>Hazmat Logistics Setup (Month 2–4)</strong>
+            <span>Arrange UN 3265, Class 8 compliant cold storage (–20°C); identify hazmat freight forwarder with temperature-controlled CMS experience; verify insurance coverage for corrosive chemical inventory; obtain State PCB consent if new storage facility</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">4</div>
+          <div class="content">
+            <strong>Trial Import &amp; Customer Delivery (Month 3–6)</strong>
+            <span>Place trial import of 10–50 kg from AGC Japan; deliver samples to Thermax, Ion Exchange India, and 1–2 pharma CRO customers; collect feedback on purity, packaging, and technical fit; validate customer interest before committing to larger inventory</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">5</div>
+          <div class="content">
+            <strong>Market Development — Pharma SPPS Segment (Month 4–9)</strong>
+            <span>Position as dedicated India supplier for Merrifield resin-grade CMS (97%+ m-isomer); target peptide synthesis programs at Laurus, Divi's, Neuland, Syngene; participate in CPhI India and India Chem trade shows as CMS specialty distributor</span>
+          </div>
+        </div>
+        <div class="step">
+          <div class="num">6</div>
+          <div class="content">
+            <strong>Manufacturing Feasibility Study (Month 9–18)</strong>
+            <span>Commission technical feasibility for CMS-P manufacturing via VT chlorination; engage CSIR-NCL (Pune) or IIT Bombay chemical engineering for process assessment; model CapEx, OpEx, and breakeven volume; present to senior management with go/no-go recommendation for domestic production</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTION 10 -->
+<div class="section" id="s10">
+  <div class="sec-hdr">
+    <div class="num">10</div>
+    <h2>Sources &amp; <span>References</span></h2>
+  </div>
+  <div class="card">
+    <div class="card-body">
+      <ol class="refs">
+        <li>ChemSpider — 3-Chloromethyl-styrene (CAS 30030-25-2, ChemSpider ID 148861) | Royal Society of Chemistry | <a href="https://www.chemspider.com/Chemical-Structure.148861.html">chemspider.com</a></li>
+        <li>Chemsrc — 3-Chloromethyl-styrene Physical/Chemical Properties (CAS 30030-25-2) | August 2025 | <a href="https://www.chemsrc.com/en/cas/30030-25-2_752284.html">chemsrc.com</a></li>
+        <li>AGC Seimi Chemical Co., Ltd. — Chloromethyl Styrene (CMS) Product Page: CMS-P and CMS-14 descriptions | <a href="https://www.seimichemical.co.jp/eng/product/function/">seimichemical.co.jp</a></li>
+        <li>BuyChemJapan — Chloromethyl Styrene CMS-P &amp; CMS-14 by AGC Seimi Chemical | <a href="https://buychemjapan.com/buychemjapan/agcseimi/Chloromethyl-Styrene-CMS-P/detail">buychemjapan.com</a></li>
+        <li>Haihang Industry — Vinylbenzyl Chloride (CAS 30030-25-2) Technical Data | November 2024 | <a href="https://haihangchem.com/products/vinylbenzyl-chloride-cas-30030-25-2/">haihangchem.com</a></li>
+        <li>Lookchem — CAS 30030-25-2 Vinylbenzyl Chloride Uses and Applications | <a href="https://www.lookchem.com/casno30030-25-2.html">lookchem.com</a></li>
+        <li>Fuda Biopharm — Chloromethyl Styrene (Merrifield Resin Precursor) Product Notes | <a href="https://www.fuda-biopharm.com/material-intermediates/chloromethyl-styrene.html">fuda-biopharm.com</a></li>
+        <li>PubMed — "NMR characterization of functional groups: isomer ratios of available chloromethylstyrene mixtures" | 2001 | <a href="https://pubmed.ncbi.nlm.nih.gov/11543602/">pubmed.ncbi.nlm.nih.gov</a></li>
+        <li>QYResearch — Global Chloromethyl Styrene Market Insights, Forecast to 2030 | 2024 | <a href="https://www.qyresearch.com/reports/3158332/chloromethyl-styrene">qyresearch.com</a></li>
+        <li>Verified Market Reports — Chloromethyl Styrene Market Size &amp; Forecast 2023–2030 | November 2024 | <a href="https://www.verifiedmarketreports.com/product/chloromethyl-styrene-market/">verifiedmarketreports.com</a></li>
+        <li>Valuates Reports — Global Chloromethyl Styrene Market 2024–2030 | May 2024 | <a href="https://reports.valuates.com/market-reports/QYRE-Auto-2Z17369/global-chloromethyl-styrene">reports.valuates.com</a></li>
+        <li>DataHorizzon Research — Chloromethyl Styrene Market 2023–2033 | <a href="https://datahorizzonresearch.com/chloromethyl-styrene-market-11094">datahorizzonresearch.com</a></li>
+        <li>IMARC Group — Ion Exchange Membrane Market (USD 1,011.5M in 2024; CAGR 3.7%; 2025–2033) | <a href="https://www.imarcgroup.com/ion-exchange-membrane-market">imarcgroup.com</a></li>
+        <li>MarketsandMarkets — Ion Exchange Resins Market (USD 2.1B in 2024; CAGR 4.8% to 2030) | <a href="https://www.marketsandmarkets.com/Market-Reports/ion-exchange-resins-market-865.html">marketsandmarkets.com</a></li>
+        <li>Grand View Research — Ion Exchange Resins Market (USD 2.04B in 2025; CAGR 5.4% to 2033) | <a href="https://www.grandviewresearch.com/industry-analysis/ion-exchange-resins-market">grandviewresearch.com</a></li>
+        <li>Mordor Intelligence — Ion Exchange Resin Market (USD 2.48B in 2026; CAGR 4.70%) | February 2026 | <a href="https://www.mordorintelligence.com/industry-reports/ion-exchange-resin-market">mordorintelligence.com</a></li>
+        <li>IEEE Spectrum — "Anion Exchange Membranes: The Future of Green Hydrogen?" | June 2025 | <a href="https://spectrum.ieee.org/anion-exchange-membrane-electrolyzer">spectrum.ieee.org</a></li>
+        <li>ScienceDaily / Waseda University — New anion exchange membrane for green hydrogen AEM water electrolyzers | November 2024 | <a href="https://www.sciencedaily.com/releases/2024/11/241114125656.htm">sciencedaily.com</a></li>
+        <li>NCBI / Polymers Journal — "Electrospun Poly(Styrene-co-VBC-co-Acrylonitrile) Nanofiber AEM for Fuel Cell" | August 2022 | <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9416048/">ncbi.nlm.nih.gov</a></li>
+        <li>Frontiers in Membrane Science — "Grand Challenges in Anion Exchange Membrane Energy Applications" | August 2025 | <a href="https://www.frontiersin.org/journals/membrane-science-and-technology/articles/10.3389/frmst.2025.1691096/full">frontiersin.org</a></li>
+        <li>Mordor Intelligence — SPPS Services Market (pharma + biotech 48.6% share; CDMOs 10.8% CAGR) | <a href="https://www.mordorintelligence.com/industry-reports/solid-phase-peptide-synthesis-services-market">mordorintelligence.com</a></li>
+        <li>GlobeNewswire / DelveInsight — Global Peptide Synthesis Market CAGR ~10% by 2032 | February 2025 | <a href="https://www.globenewswire.com/news-release/2025/02/26/3033198/0/en/Global-Peptide-Synthesis-Market-to-Surge-at-a-Tremendous-CAGR-of-10-by-2032-DelveInsight.html">globenewswire.com</a></li>
+        <li>Market Growth Reports — 4-Vinylbenzyl Chloride Market (India imported 400+ MT 4-VBC in 2023) | 2024 | <a href="https://www.marketgrowthreports.com/market-reports/4-vinylbenzyl-chloride-market-110725">marketgrowthreports.com</a></li>
+        <li>NCBI / Data in Brief — "Characterization of Poly(chloromethylstyrene) with Clay" | January 2021 | <a href="https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7820932/">ncbi.nlm.nih.gov</a></li>
+        <li>US Patent 6015645 — Photoconductive imaging members / PCMS polymerization methods | USPTO | <a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/6015645">image-ppubs.uspto.gov</a></li>
+        <li>US Patent 4859736 — Synthetic polystyrene resin for solid phase peptide synthesis (Merrifield) | USPTO | <a href="https://image-ppubs.uspto.gov/dirsearch-public/print/downloadPdf/4859736">image-ppubs.uspto.gov</a></li>
+        <li>IBEF — Indian Chemical Industry Overview (USD 250B in 2024; 6th largest globally) | <a href="https://www.ibef.org/exports/chemical-industry-india">ibef.org</a></li>
+        <li>ChemRadar — India DGFT Announces Adjustments to Import Policies for Specific Chemicals (Oct 2025) | November 2025 | <a href="https://www.chemradar.com/en/news/detail/f36sy3uesl4w">chemradar.com</a></li>
+      </ol>
+    </div>
+  </div>
+</div>
+
+</div><!-- end sections -->
+
+<footer>
+  <strong style="color:#cde">CONFIDENTIAL — INTERNAL USE ONLY</strong><br>
+  Prepared by Market Intelligence &amp; Data Analytics | <span>June 2026</span><br>
+  Based on publicly available secondary sources. Trade data for pure 3-CMS (m-isomer) is limited; estimates flagged accordingly.<br>
+  <span>To export as PDF: Click "⬇ Download PDF" in the sidebar → File → Print → Save as PDF in Chrome</span>
+</footer>
+
+</div><!-- end main -->
+
+<script>
+// Sidebar active link on scroll
+const sections = document.querySelectorAll('.section');
+const navLinks = document.querySelectorAll('#sidenav a');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(entry => {
+    if (entry.isIntersecting) {
+      const id = entry.target.id;
+      navLinks.forEach(link => {
+        link.classList.remove('active');
+        if (link.getAttribute('href') === '#' + id) {
+          link.classList.add('active');
+        }
+      });
+    }
+  });
+}, { rootMargin: '-20% 0px -70% 0px', threshold: 0 });
+sections.forEach(s => observer.observe(s));
+</script>
+</body>
+</html>
